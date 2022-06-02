@@ -1,0 +1,3 @@
+Tug of war problem is an array problem that requires to divide a set into two subsets with equal number of elements (if set has odd number of elements difference with one). The main objective is to minimize difference of the sums of subsets.
+
+The solution is to calculate the sum for all set and each possible half(ish) subset. If we take difference of each subset sum with the half of set sum, we obtain a value that represents the deviation from making subset sums equal. Then, it is possible to find the minimum difference and hence find the solution to Tug of War problem.
